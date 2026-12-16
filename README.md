@@ -35,7 +35,7 @@ View my [GitHub Stats](/pages/stats.md)
 #### ⭐ Recent Stars
 
 - [daboynb/Safetycore-placeholder](https://github.com/daboynb/Safetycore-placeholder) - Placeholder APK to permanently block Google SafetyCore installation and updates (1 week ago)
-- [mauricioabreu/golings](https://github.com/mauricioabreu/golings) - rustlings but for golang this time (3 weeks ago)
+- [mauricioabreu/golings](https://github.com/mauricioabreu/golings) - rustlings but for golang this time (4 weeks ago)
 - [ArcaneNibble/awawausb](https://github.com/ArcaneNibble/awawausb) - WebUSB for fopses (3 months ago)
 - [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) - Get Android app updates straight from the source. (3 months ago)
 - [quickshell-mirror/quickshell](https://github.com/quickshell-mirror/quickshell) - Flexible toolkit for making desktop shells with QtQuick, for Wayland and X11 (3 months ago)
